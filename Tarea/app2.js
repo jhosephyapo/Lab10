@@ -4,7 +4,7 @@ async function mostrarPosts() {
 
   try {
     const respuesta = await fetch(
-      "https://jsonplaceholder.typicode.com/posts?userId=1"
+      "https://jsonplaceholder.typicode.com/posts?usuarioId=1"
     );
 
     if (!respuesta.ok) {
